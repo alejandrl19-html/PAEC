@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tejones de miel — Proyecto Secundaria</title>
+  <style>
+    :root{--accent:#ff6b35;--muted:#6b7280;--bg:#fbfbfc}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height:1.6; margin:0; background:var(--bg); color:#0f172a}
+    .wrap{max-width:920px;margin:28px auto;padding:22px;background:#fff;border-radius:12px;box-shadow:0 6px 20px rgba(6,9,14,0.06)}
+    header{display:flex;gap:18px;align-items:center}
+    .logo{width:84px;height:84px;border-radius:12px;overflow:hidden;flex:0 0 84px;background:linear-gradient(135deg,var(--accent),#c94a2a);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1{font-size:1.6rem;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 18px}
+    nav{display:flex;gap:10px;flex-wrap:wrap}
+    nav a{background:#fff6f4;padding:8px 12px;border-radius:8px;color:var(--accent);text-decoration:none;font-weight:600}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:18px}
+    .card{background:#fff;padding:14px;border-radius:10px;border:1px solid #f3e7e4}
+    img.responsive{width:100%;height:auto;border-radius:8px;display:block}
+    h2{margin-top:0}
+    ul{padding-left:1.1rem}
+    .muted{color:var(--muted);font-size:0.95rem}
+    .fact{background:linear-gradient(90deg,#fff7f3,#fffaf8);padding:10px;border-radius:8px;margin:10px 0}
+    .quiz button{display:block;width:100%;padding:10px;border-radius:8px;border:0;background:var(--accent);color:white;font-weight:700;margin-top:8px}
+    footer{color:var(--muted);font-size:0.9rem;text-align:center;margin-top:18px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr} .logo{width:64px;height:64px;flex:0 0 64px}}
+    .accordion{border-top:1px dashed #f5e6e2;padding-top:10px;margin-top:10px}
+    .btn-light{background:#fff3ef;padding:8px 10px;border-radius:8px;border:0}
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <header>
+      <div class="logo" aria-hidden="true">TM</div>
+      <div>
+        <h1>Tejones de miel: pequeños valientes</h1>
+        <p class="lead">Una pagina informativa para secundaria sobre el famoso tejón de miel (mellivora capensis): su vida, comportamiento y curiosidades.</p>
+        <nav aria-label="Secciones rápidas">
+          <a href="#que-es">¿Que es?</a>
+          <a href="#habitat">Habitat</a>
+          <a href="#alimentacion">Alimentacion</a>
+          <a href="#adaptaciones">Adaptaciones</a>
+          <a href="#quiz">Mini quiz</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="grid" aria-labelledby="principal">
+      <div>
+        <article class="card" id="que-es">
+          <h2 id="principal">¿Que es un tejón de miel?</h2>
+          <p class="muted">El tejón de miel, conocido en ingles como "honey badger", es un mamifero robusto famoso por su valentia, fuerza y por ser casi indiferente a peligros como serpientes venenosas. Su nombre cientifico es <em>Mellivora capensis</em>.</p>
+                    <div class="fact"><strong>Dato rapido:</strong> los tejones de miel han sido documentados robando miel de colmenas y enfrentandose a abejas y a la misma colmena.</div>
+        </article>
+
+        <article class="card" id="habitat">
+          <h2>Habitat y distribucion</h2>
+          <p>Se encuentran en Africa subsahariana, partes del sur de Asia y el subcontinente indio. Viven en diferentes habitats: sabanas, bosques abiertos, y zonas de matorral.</p>
+          <ul>
+            <li>Prefieren areas con cuevas o madrigueras donde refugiarse.</li>
+            <li>Son solitarios y territoriales.</li>
+            <li>Se adaptan a climas variados.</li>
+          </ul>
+        </article>
+
+        <article class="card" id="alimentacion">
+          <h2>Alimentacion</h2>
+          <p class="muted">Son omnivoros con preferencia por invertebrados, pequeños vertebrados, frutas y, por supuesto, miel.</p>
+          <ol>
+            <li>Comen insectos, roedores, reptiles y aves pequeñas.</li>
+            <li>Abren colmenas y comen larvas y miel.</li>
+            <li>Pueden cazar serpientes y resistir algunas picaduras venenosas.</li>
+          </ol>
+        </article>
+
+        <article class="card" id="adaptaciones">
+          <h2>Adaptaciones y comportamiento</h2>
+          <p>Estas caracteristicas ayudan al tejón de miel a sobrevivir frente a depredadores y en ambientes hostiles:</p>
+          <ul>
+            <li><strong>Piel gruesa:</strong> dificulta mordidas y venenos.</li>
+            <li><strong>Dientes fuertes y garras:</strong> para excavar y desgarrar.</li>
+            <li><strong>Valentia extrema:</strong> enfrentan animales mas peligrosos sin retroceder.</li>
+            <li><strong>Alta inteligencia:</strong> usan objetos y estrategias para obtener comida (por ejemplo, cooperacion con aves como el "honeyguide").</li>
+          </ul>
+          <div class="accordion">
+            <button class="btn-light" onclick="toggleInfo('more1')">¿Como se protegen del veneno?</button>
+            <div id="more1" style="display:none;margin-top:8px">Su piel suelta y gruesa reduce el efecto de las mordidas; ademas, su comportamiento rapido y su tolerancia fisiologica ayudan a sobrevivir a picaduras que matarían a otros mamiferos.</div>
+          </div>
+        </article>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Ficha rapida</h3>
+          <p><strong>Clase:</strong> Mammalia<br><strong>Alimentacion:</strong> Omnivoro<br><strong>Longevidad:</strong> 10-15 anos en libertad</p>
+          <h4>Curiosidades</h4>
+          <ul>
+            <li>Famosos por su audacia frente a serpientes venenosas.</li>
+            <li>Se han observado cooperando con aves que indican colmenas de abejas.</li>
+            <li>Tienen una reputacion de "no tener miedo" entre los campesinos locales.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Mini video (enlace)</h3>
+          <p class="muted">Busca videos cortos para ver su comportamiento frente a colmenas o serpientes.</p>
+          <p><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=tejones+de+miel+comportamiento" class="btn-light">Ver ejemplos en YouTube</a></p>
+        </div>
+
+        <div class="card quiz" id="quiz">
+          <h3>Mini quiz</h3>
+          <p>Comprueba lo que aprendiste (nivel secundaria):</p>
+          <label>1) ¿Que comen los tejones de miel principalmente?</label>
+          <button onclick="answer('1','Insectos')">A) Insectos y pequeños animales</button>
+          <button onclick="answer('1','Solo frutas')">B) Solo frutas</button>
+          <div id="res1" class="muted"></div>
+
+          <label style="margin-top:8px">2) ¿Donde viven la mayoria de los tejones de miel?</label>
+          <button onclick="answer('2','Africa')">A) Africa subsahariana</button>
+          <button onclick="answer('2','Antartida')">B) La Antartida</button>
+          <div id="res2" class="muted"></div>
+
+          <label style="margin-top:8px">3) ¿Para que usan sus garras?</label>
+          <button onclick="answer('3','Excavar')">A) Excavar y desgarrar</button>
+          <button onclick="answer('3','Nadar')">B) Nadar</button>
+          <div id="res3" class="muted"></div>
+
+        </div>
+
+        <div class="card">
+          <h3>Actividad rapida</h3>
+          <p>Investiga un caso real donde un tejón de miel haya interactuado con humanos o con abejas y escribe un resumen de 5 lineas sobre lo que sucedio y por que fue importante.</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      <p>Creado por Alejandro Morales</p>
+    </footer>
+  </main>
+
+  <script>
+    function answer(id, choice){
+      const correct = { '1':'Insectos', '2':'Africa', '3':'Excavar' };
+      const res = document.getElementById('res'+id);
+      if(choice === correct[id]){ res.textContent = '¡Correcto! ✅'; res.style.color = 'green'; }
+      else{ res.textContent = 'No es correcto. Intenta de nuevo. ❌'; res.style.color = 'crimson'; }
+    }
+    function toggleInfo(id){
+      const el = document.getElementById(id);
+      el.style.display = (el.style.display === 'none')? 'block':'none';
+    }
+  </script>
+</body>
+</html>
